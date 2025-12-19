@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Davina Top</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+      <link rel="icon" type="image/png" href="https://ads2.b-cdn.net/davinatop/favicon.ico">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #ffffff;
+        }
+
+        /* Header Banner */
+        .hero {
+            background: url('https://ads2.b-cdn.net/davinatop/1.webp') center/cover no-repeat;
+            text-align: center;
+            padding: 120px 20px;
+            color: #000;
+            font-weight: bold;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            margin-top: -10px;
+            font-size: 18px;
+        }
+
+        .btn-cta {
+            background: #a1004b;
+            padding: 12px 30px;
+            color: white;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        /* Section Title */
+        .section-title {
+            text-align: center;
+            padding: 40px 20px;
+            font-size: 24px;
+            font-weight: 500;
+        }
+
+        /* GALLERY SECTION BG */
+        .gallery-section {
+            background: url('https://ads2.b-cdn.net/davinatop/2.webp') center/cover no-repeat;
+            padding: 40px 0;
+            position: relative;
+        }
+
+        .gallery-section::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: rgba(255,255,255,0.7);
+            backdrop-filter: blur(4px);
+        }
+
+        /* Gallery Images */
+        .gallery {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 20px;
+            flex-wrap: wrap;
+        }
+
+        .gallery img {
+            width: 300px;
+            border-radius: 8px;
+        }
+
+        /* Material Section */
+        .material {
+            text-align: center;
+            padding: 60px 20px;
+            font-size: 20px;
+            position: relative;
+            background: url('https://ads2.b-cdn.net/davinatop/3.webp') center/cover no-repeat;
+        }
+
+        /* Overlay agar teks tetap jelas */
+        .material::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(255,255,255,0.7);
+            backdrop-filter: blur(4px);
+        }
+
+        .material h2, 
+        .material ul {
+            position: relative;
+            z-index: 2;
+        }
+
+        .material ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 20px;
+        }
+
+        .material ul li {
+            margin: 8px 0;
+        }
+
+        /* CATALOG SECTION BG */
+        .catalog-section {
+            background: url('https://ads2.b-cdn.net/davinatop/4.webp') center/cover no-repeat;
+            padding: 60px 0;
+            position: relative;
+        }
+
+        .catalog-section::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: rgba(255,255,255,0.7);
+            backdrop-filter: blur(4px);
+        }
+
+        /* Catalog */
+        .catalog {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            padding: 40px 20px;
+        }
+
+        .catalog-item {
+            text-align: center;
+            width: 300px;
+        }
+
+        .catalog-item img {
+            width: 100%;
+            border-radius: 8px;
+        }
+
+        .catalog-item h3 {
+            margin: 10px 0 0;
+            font-size: 18px;
+        }
+
+        .catalog-item p {
+            margin: 5px 0;
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        /* Promo Banner */
+        .promo {
+            background: #ffe8a6;
+            padding: 50px 20px;
+            margin-top: 40px;
+            text-align: center;
+            font-size: 22px;
+            font-weight: 600;
+        }
+
+        .promo span {
+            color: #a1004b;
+            font-size: 26px;
+        }
+
+        /* Form Section */
+        .form-section {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        input {
+            width: 80%;
+            max-width: 500px;
+            padding: 12px;
+            margin-top: 10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        .wa-btn {
+            display: inline-block;
+            margin-top: 20px;
+            background: #25D366;
+            padding: 14px 28px;
+            color: white;
+            font-size: 16px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .wa-btn:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO -->
+    <div class="hero">
+        <h1>DAVINA TOP</h1>
+        <p>Kece Dengan Style Davinna Top</p>
+        <a href="#order" class="btn-cta">Klik Disini</a>
+    </div>
+
+    <div class="section-title">
+        Dengan Bahan Beauty Crepe Super Lembut Dengan Style Yang Kece Abis
+    </div>
+
+    <!-- GALLERY SECTION -->
+    <div class="gallery-section">
+        <div class="gallery">
+            <img src="https://ads2.b-cdn.net/davinatop/6.webp">
+            <img src="https://ads2.b-cdn.net/davinatop/7.jpg">
+            <img src="https://ads2.b-cdn.net/davinatop/8.jpg">
+        </div>
+    </div>
+
+    <!-- MATERIAL -->
+    <div class="material">
+        <h2>Material: Linnen / Semi Wool ⭐⭐⭐⭐⭐</h2>
+        <ul>
+            <li>- bahan sangat mewah</li>
+            <li>- terdapat serat pada bahan</li>
+            <li>- tidak panas</li>
+            <li>- kancing pada vest aktif</li>
+            <li>- belt bisa lepas pasang</li>
+            <li>- model celana membuat kaki lebih jenjang</li>
+        </ul>
+    </div>
+
+    <!-- CATALOG SECTION -->
+    <div class="catalog-section">
+        <div class="catalog">
+            <div class="catalog-item">
+                <img src="https://ads2.b-cdn.net/davinatop/9.webp">
+                <h3>All Variant</h3>
+                <p>RP. 99.000</p>
+            </div>
+
+            <div class="catalog-item">
+                <img src="https://ads2.b-cdn.net/davinatop/10.png">
+                <h3>Davina Biru</h3>
+                <p>RP. 99.000</p>
+            </div>
+
+            <div class="catalog-item">
+                <img src="https://ads2.b-cdn.net/davinatop/10.webp">
+                <h3>Davina Putih</h3>
+                <p>RP. 99.000</p>
+            </div>
+
+            <div class="catalog-item">
+                <img src="https://ads2.b-cdn.net/davinatop/11.webp">
+                <h3>Davina Mocca</h3>
+                <p>RP. 99.000</p>
+            </div>
+
+            <div class="catalog-item">
+                <img src="https://ads2.b-cdn.net/davinatop/12.png">
+                <h3>Davina Kuning</h3>
+                <p>RP. 99.000</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- PROMO -->
+    <div class="promo">
+        DAPATKAN POTONGAN HARGA HARI INI TANPA SYARAT<br><br>
+        <span>#BAYARDIRUMAH</span>
+    </div>
+
+    <!-- FORM -->
+    <div class="form-section" id="order">
+        <h3>Silahkan isi form pemesanan di bawah lalu klik tombol<br><b>"AMBIL PROMO"</b></h3>
+
+        <input type="text" placeholder="Nama Lengkap"><br>
+        <input type="text" placeholder="Alamat Lengkap"><br>
+        <input type="number" placeholder="No. WhatsApp"><br>
+
+        <a href="https://wa.me/+628135448888" class="wa-btn">Message Me On WhatsApp</a>
+    </div>
+
+</body>
+</html>
